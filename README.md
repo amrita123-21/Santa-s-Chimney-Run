@@ -2,9 +2,7 @@
 
 It’s Christmas Eve, the sleigh is packed, and five houses are still waiting for their presents. **Santa’s Chimney Run** is a cozy top-down maze game where you steer Santa’s reindeer sleigh through a snowy hedge maze, drop gifts down every chimney, and try not to get caught by the sneaky goblins patrolling the paths.
 
-👉 **[Play the game here](https://amrita123-21.github.io/Santa-s-Chimney-Run/)** — no downloads or sign-ups needed, just open it in your browser.
-
----
+👉 **[Play the game here](https://amrita123-21.github.io/Santa-s-Chimney-Run/)** 
 
 ### What It’s About
 
