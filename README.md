@@ -20,6 +20,5 @@ It’s Christmas Eve, the sleigh is packed, and five houses are still waiting fo
 4. Deliver all 5 gifts before your Christmas Angels run out.
 
 ### Built With
-
 Just clean, lightweight web tech—**HTML5 Canvas**, **CSS3**, **JavaScript**, and the **Web Audio API**.
 
